@@ -2,8 +2,9 @@
 
 An interactive Python number-guessing game with player score tracking, guess history, unique guesses set, and input validation.
 
-## 🔗 Repository & Quick Links
+## 🚀 Live Demo & Repository
 
+- **Live URL:** https://sakthi1848.github.io/Lucky-Number-Mini-Game/
 - **Repository:** https://github.com/sakthi1848/Lucky-Number-Mini-Game
 - **Main Source File:** [lucky_number.py](https://github.com/sakthi1848/Lucky-Number-Mini-Game/blob/main/lucky_number.py)
 - **Author Profile:** https://github.com/sakthi1848
@@ -19,11 +20,16 @@ An interactive Python number-guessing game with player score tracking, guess his
 | # | File | Language | Description |
 | --- | --- | --- | --- |
 | 1 | [lucky_number.py](https://github.com/sakthi1848/Lucky-Number-Mini-Game/blob/main/lucky_number.py) | Python 3 | Interactive guessing game CLI |
+| 2 | [index.html](https://github.com/sakthi1848/Lucky-Number-Mini-Game/blob/main/index.html) | HTML5 / CSS3 / JS | Interactive browser demo & simulator |
 
 ## 🛠️ Repository Structure
 
 ```text
 Lucky-Number-Mini-Game/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+├── index.html
 ├── lucky_number.py
 └── README.md
 ```
@@ -41,6 +47,11 @@ python lucky_number.py
 - Python 3
 - random
 - Dictionaries & Sets
+
+## ⚙️ Deployment
+
+- **Entry Point (`index.html`):** Interactive web simulation served at https://sakthi1848.github.io/Lucky-Number-Mini-Game/
+- **GitHub Pages Workflow (`.github/workflows/deploy.yml`):** Automatically deploys the static web demo to GitHub Pages on every push to `main`.
 
 ## 👤 Author
 
