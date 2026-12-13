@@ -7,7 +7,6 @@ An interactive Python number-guessing game with player score tracking, guess his
 - **Repository:** https://github.com/sakthi1848/Lucky-Number-Mini-Game
 - **Main Source File:** [lucky_number.py](https://github.com/sakthi1848/Lucky-Number-Mini-Game/blob/main/lucky_number.py)
 - **Author Profile:** https://github.com/sakthi1848
-- **Web Showcase Hub:** https://sakthi1848.github.io/WebInterface---Projects/
 
 ## ✨ Key Features
 
@@ -47,5 +46,4 @@ python lucky_number.py
 
 - **Sakthivel S**
 - **GitHub:** [@sakthi1848](https://github.com/sakthi1848)
-- **Project Hub:** [Web Projects Showcase](https://sakthi1848.github.io/WebInterface---Projects/)
 - **Department:** B.E. CSE — Cyber Security
